@@ -1,6 +1,6 @@
 {
     "name": "floaty",
-    "version": "0.0.0",
+    "version": "0.1.0",
     "repo": "goodcleanfun/floaty",
     "description": "Floating point comparisons and utility functions",
     "keywords": ["floating point", "float", "double", "math", "utility"],
