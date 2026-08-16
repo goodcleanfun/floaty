@@ -1,0 +1,15 @@
+{
+    "name": "floaty",
+    "version": "0.0.0",
+    "repo": "goodcleanfun/floaty",
+    "description": "Floating point comparisons and utility functions",
+    "keywords": ["floating point", "float", "double", "math", "utility"],
+    "license": "MIT",
+    "development" : {
+        "silentbicycle/greatest": "*"
+    },
+    "src": [
+        "src/floaty.h"
+    ]
+    
+  }
